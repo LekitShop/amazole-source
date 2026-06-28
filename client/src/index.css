@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Soft, elegant dermatology palette */
+  --font-sans: 'Plus Jakarta Sans', sans-serif;
+  --font-display: 'Playfair Display', serif;
+
+  --background: 40 33% 98%; /* #fcf9f2 Soft beige */
+  --foreground: 30 20% 15%; /* #2e2823 Dark charcoal/brown */
+  
+  --card: 0 0% 100%;
+  --card-foreground: 30 20% 15%;
+  
+  --popover: 0 0% 100%;
+  --popover-foreground: 30 20% 15%;
+  
+  --primary: 32 40% 55%; /* #ba8e5d Elegant gold/brown */
+  --primary-foreground: 0 0% 100%;
+  
+  --secondary: 36 20% 90%; /* #ebe7e0 Light greige */
+  --secondary-foreground: 30 20% 15%;
+  
+  --muted: 36 20% 94%; 
+  --muted-foreground: 30 10% 45%;
+  
+  --accent: 20 40% 90%; /* Soft blush/peach */
+  --accent-foreground: 30 20% 15%;
+  
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+
+  --border: 36 15% 85%;
+  --input: 36 15% 85%;
+  --ring: 32 40% 55%;
+
+  --radius: 0.75rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: var(--font-sans);
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    @apply tracking-tight;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom Utilities for Premium Look */
+.glass-effect {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, hsl(30, 20%, 15%) 0%, hsl(32, 40%, 45%) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}

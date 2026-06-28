@@ -1,0 +1,107 @@
+Create a high-converting Brazilian Portuguese sales page (PT-BR) for a skin dark spot corrector product.
+
+IMPORTANT:
+- The entire website content must be written in Brazilian Portuguese.
+- The structure and persuasive flow must strictly follow the AIDA marketing methodology (Attention, Interest, Desire, Action).
+- The page must be optimized for conversions and mobile-first design.
+- Use modern, clean, elegant layout.
+- Use strong persuasive copywriting.
+- Use emotional triggers, social proof, urgency, authority, and scarcity.
+- The tone should be confident, trustworthy, and persuasive — but not exaggerated or unrealistic.
+- Avoid medical claims or promises of guaranteed results.
+- Assume I already have product images and lifestyle images to include.
+
+STRUCTURE TO FOLLOW:
+
+1) HERO SECTION (ATTENTION)
+- Strong, emotionally compelling headline focused on eliminating skin dark spots.
+- Subheadline reinforcing transformation and confidence.
+- Short persuasive paragraph.
+- 3 bullet points highlighting key benefits.
+- Primary CTA button (ex: "Quero Minha Pele Renovada Agora").
+- Space for product image.
+- Trust badges below CTA (Compra Segura, Garantia, Entrega Rápida).
+
+2) PROBLEM AGITATION (INTEREST)
+- Describe common frustrations with dark spots.
+- Talk about low self-esteem, makeup dependency, trying many products without success.
+- Build emotional connection.
+- Use storytelling tone.
+
+3) INTRODUCE THE PRODUCT (INTEREST → DESIRE)
+- Present the product as the effective, modern solution.
+- Highlight natural ingredients (leave placeholders for ingredients).
+- Explain how it works in simple terms.
+- Include benefit-driven bullet points (not feature-driven).
+
+4) BENEFITS SECTION (DESIRE)
+- Clear benefit blocks with icons.
+Examples:
+- Uniformiza o tom da pele
+- Reduz manchas visíveis
+- Hidratação profunda
+- Textura leve e rápida absorção
+- Indicado para todos os tipos de pele
+
+5) SOCIAL PROOF (DESIRE)
+- Create testimonial section in Brazilian Portuguese.
+- Include at least 5 realistic testimonials with name and city.
+- Show transformation-style feedback (without exaggerated promises).
+- Add a rating section (ex: 4.8/5 based on 1.237 clientes).
+
+6) BEFORE AND AFTER SECTION
+- Placeholder for before/after images.
+- Reinforce transformation message responsibly.
+
+7) HOW TO USE
+- Simple 3-step usage instructions.
+- Make it easy and practical.
+
+8) GUARANTEE SECTION
+- 7 or 30-day satisfaction guarantee.
+- Reduce buyer risk.
+- Reassure secure checkout.
+
+9) FAQ SECTION
+- At least 6 frequently asked questions.
+- Answer objections (Does it work on melasma? Is it safe? When do I see results? Is it tested? Can I use with makeup?).
+
+10) URGENCY + SCARCITY
+- Limited stock message.
+- Promotional price warning.
+- Countdown placeholder.
+
+11) FINAL CTA (ACTION)
+- Strong closing argument.
+- Emotional reinforcement.
+- Bold CTA button.
+
+DESIGN REQUIREMENTS:
+- Clean typography.
+- Soft dermatology-style color palette (white, beige, soft gold, light brown, pastel tones).
+- Rounded buttons.
+- Smooth scroll.
+- Subtle animations.
+- Mobile responsive.
+- Sticky CTA button on mobile.
+- Optimized for fast loading.
+
+COPY STYLE:
+- Persuasive but compliant.
+- Avoid medical or therapeutic claims.
+- Do not say “guaranteed results” or “miracle”.
+- Use transformation language instead.
+- Write naturally for Brazilian women aged 25–55.
+
+SEO:
+- Optimize headings with keywords like:
+  - clareador de manchas
+  - manchas na pele
+  - uniformizar tom da pele
+  - tratamento para manchas
+
+OUTPUT:
+Generate complete HTML + CSS (and minimal JavaScript if needed).
+Make it ready to deploy.
+Use semantic structure.
+Well organized and clean code.
